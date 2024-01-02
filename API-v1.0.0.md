@@ -1,5 +1,11 @@
+DOMAIN: http://localhost:3000/
 
-### HTTP Request: `POST /api/v1/messages`
+BASE URI: `/api/v1`
+
+# Message Box
+HTTP Request: `POST /messages`
+
+Parameters: none
 
 Request Body:
 ```
@@ -7,6 +13,7 @@ Request Body:
   "userInput": "userInput"
 }
 ```
+
 
 Response Example:
 ```json
